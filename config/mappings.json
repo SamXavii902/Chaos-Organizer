@@ -1,0 +1,20 @@
+{
+  "mappings": {
+    ".jpg": "Images",
+    ".jpeg": "Images",
+    ".png": "Images",
+    ".gif": "Images",
+    ".mp4": "Videos",
+    ".mov": "Videos",
+    ".pdf": "Documents",
+    ".docx": "Documents",
+    ".txt": "Documents",
+    ".mp3": "Audio",
+    ".zip": "Archives",
+    ".rar": "Archives",
+    ".exe": "Installers",
+    ".msi": "Installers"
+  },
+  "watch_directory": "C:/Users/vamsi/Downloads",
+  "log_file": "./logs/chaos.log"
+}

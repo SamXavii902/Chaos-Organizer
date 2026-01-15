@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+logs/
+Downloads_Test/
+Pre-Trash/
+*.log
+debug_run.txt
+make_old_files.py
+setup_dirs.py
+check_imports.py
+.gemini/
+.agent/
